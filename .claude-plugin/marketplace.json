@@ -1,0 +1,18 @@
+{
+  "name": "comunidad-opr-clientes",
+  "owner": {
+    "name": "OPR Solutions",
+    "url": "https://oprsolutions.mx"
+  },
+  "metadata": {
+    "description": "Skills y agentes gratis de OPR Solutions para su comunidad"
+  },
+  "plugins": [
+    {
+      "name": "opr-clientes",
+      "source": "./",
+      "description": "Recupera a los que dejaron de venir, contesta mensajes y reseñas, escribe como tú y haz piezas con tu marca. Cinco skills y dos agentes: mensajes y seguimiento.",
+      "category": "productivity"
+    }
+  ]
+}
