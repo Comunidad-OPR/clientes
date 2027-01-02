@@ -1,11 +1,12 @@
 <picture><source media="(max-width: 600px)" srcset="arte/clientes-portada-cel.webp"><img src="arte/clientes-portada.webp" width="100%" alt="Clientes, plugin gratis de OPR con 5 skills y 2 agentes. Que regresen, que les contestes bien y que tu marca se vea tuya."></picture>
 
 <p align="center">
-  <a href="https://github.com/Comunidad-OPR/clientes/releases/latest/download/opr-clientes.zip"><img src="arte/boton-descargar.webp" height="52" alt="Descargar gratis"></a>
+  <a href="#instálalo-en-claude"><img src="arte/boton-descargar.webp" height="52" alt="Instalar en Claude"></a>
   <a href="#las-5-skills"><img src="arte/boton-que-trae.webp" height="52" alt="Ver qué trae"></a>
 </p>
 
-<p align="center">Para descargarlo no necesitas cuenta de GitHub ni saber programar.</p>
+<p align="center">Gratis. No necesitas cuenta de GitHub ni saber programar.</p>
+<p align="center"><sub>Proyecto independiente de OPR Solutions. No está afiliado a Anthropic ni a OpenAI, ni respaldado por ellos.</sub></p>
 
 Muchas ventas se pierden con gente que ya te conoce: el que dejó de venir, el mensaje sin contestar, la cotización que nadie retomó. Este plugin te ayuda a retomarlas.
 
