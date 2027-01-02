@@ -7,7 +7,7 @@
 
 <p align="center">Para descargarlo no necesitas cuenta de GitHub ni saber programar.</p>
 
-Lo que se te va no siempre es un cliente nuevo que no llegó. Muchas veces es el que ya te compraba, el mensaje que se quedó sin contestar o la cotización que nadie retomó. Este plugin junta lo que necesitas para que eso no se te pase.
+Muchas ventas se pierden con gente que ya te conoce: el que dejó de venir, el mensaje sin contestar, la cotización que nadie retomó. Este plugin te ayuda a retomarlas.
 
 Un **plugin** es un paquete: lo instalas una vez y te llegan sus 5 skills y sus 2 agentes juntos. Trae 2 programas: uno revisa tus ventas y otro mide si tus colores se leen. No se conectan a internet.
 
@@ -27,7 +27,7 @@ Una skill es una tarea que la IA ya sabe hacer bien. Las usas en el chat de Clau
 
 <picture><source media="(max-width: 600px)" srcset="arte/clientes-agentes-cel.webp"><img src="arte/clientes-agentes.webp" width="100%" alt="Mensajes entrega una lista de 9 personas que esperan respuesta. Seguimiento dice a 6 que les escribas, a 1 que le hables tú y a 1 que no le escribas."></picture>
 
-Un agente trabaja sobre una carpeta completa, usa varias skills y te deja el resultado en un archivo. Tú lo revisas, porque ninguno manda mensajes, compra ni borra.
+Un agente revisa una carpeta o un documento completo y te entrega lo que encontró. Tú lo revisas, porque ninguno manda mensajes, compra ni borra.
 
 **[mensajes](agents/mensajes.md).** Lee los chats que exportaste, encuentra a quién le debes respuesta y deja escrita cada una. Lo delicado te lo deja para que llames tú.
 
@@ -49,7 +49,7 @@ Usa el agente seguimiento. Mandé cotizaciones y varios no me han contestado.
 
 1. [Descarga el ZIP](https://github.com/Comunidad-OPR/clientes/releases/latest/download/opr-clientes.zip) y no lo descomprimas.
 2. Entra a [claude.ai](https://claude.ai) desde tu computadora. En **Settings > Capabilities**, prende **Code execution and file creation** (en algunas cuentas se llama **Create and edit files**).
-3. Abre **Plugins > Add > Upload plugin** y sube el ZIP. Escribe `/` para ver lo que llegó.
+3. Abre **Plugins > Add > Upload plugin** y sube el ZIP. Si tu menú dice **Customize**, entra ahí a **Plugins**. Escribe `/` para ver lo que llegó.
 
 Luego abre un chat, sube tus archivos y pide lo que necesitas, por ejemplo:
 
