@@ -27,7 +27,7 @@ Una skill es una tarea que la IA ya sabe hacer bien. Las usas en el chat de Clau
 
 <picture><source media="(max-width: 600px)" srcset="arte/clientes-agentes-cel.webp"><img src="arte/clientes-agentes.webp" width="100%" alt="Mensajes entrega una lista de 9 personas que esperan respuesta. Seguimiento dice a 6 que les escribas, a 1 que le hables tú y a 1 que no le escribas."></picture>
 
-Un agente revisa una carpeta o un documento completo y te entrega lo que encontró. Tú lo revisas, porque ninguno manda mensajes, compra ni borra.
+Un agente trabaja sobre una carpeta completa, usa varias skills y te deja el resultado en un archivo. Tú lo revisas, porque ninguno manda mensajes, compra ni borra.
 
 **[mensajes](agents/mensajes.md).** Lee los chats que exportaste, encuentra a quién le debes respuesta y deja escrita cada una. Lo delicado te lo deja para que llames tú.
 
